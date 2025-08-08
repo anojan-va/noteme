@@ -1,0 +1,403 @@
+{
+    "designSystem": {
+      "name": "Mobile Login App Design System",
+      "version": "1.0",
+      "platform": "React Native / Expo"
+    },
+    
+    "colorPalette": {
+      "primary": {
+        "purple900": "#4A2B7C",
+        "purple800": "#5B3A8D",
+        "purple700": "#6B4A9E",
+        "purple600": "#7C5BAF"
+      },
+      "secondary": {
+        "teal500": "#4ECDC4",
+        "teal400": "#5ED4CB",
+        "teal300": "#6EDBD2"
+      },
+      "neutrals": {
+        "white": "#FFFFFF",
+        "gray100": "#F8F9FA",
+        "gray200": "#E9ECEF",
+        "gray300": "#DEE2E6",
+        "gray400": "#CED4DA",
+        "gray500": "#ADB5BD",
+        "gray600": "#6C757D",
+        "gray700": "#495057",
+        "gray800": "#343A40"
+      },
+      "semantic": {
+        "success": "#28A745",
+        "warning": "#FFC107",
+        "error": "#DC3545",
+        "info": "#17A2B8"
+      }
+    },
+  
+    "gradients": {
+      "primaryBackground": {
+        "type": "linear",
+        "angle": "135deg",
+        "colors": ["#4A2B7C", "#6B4A9E"],
+        "locations": [0, 1],
+        "application": "Screen background only"
+      },
+      "buttonPrimary": {
+        "type": "linear", 
+        "angle": "90deg",
+        "colors": ["#4ECDC4", "#5ED4CB"],
+        "locations": [0, 1],
+        "application": "Primary action buttons only"
+      }
+    },
+  
+    "typography": {
+      "heading1": {
+        "fontSize": 28,
+        "fontWeight": "700",
+        "lineHeight": 34,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "application": "Page titles only"
+      },
+      "body1": {
+        "fontSize": 16,
+        "fontWeight": "400",
+        "lineHeight": 22,
+        "color": "#495057",
+        "application": "Input field text, general content"
+      },
+      "label": {
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 20,
+        "color": "#FFFFFF",
+        "application": "Form field labels"
+      },
+      "button": {
+        "fontSize": 18,
+        "fontWeight": "600",
+        "lineHeight": 24,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "application": "Button text only"
+      },
+      "link": {
+        "fontSize": 14,
+        "fontWeight": "500",
+        "lineHeight": 20,
+        "color": "#4ECDC4",
+        "textDecorationLine": "none",
+        "application": "Clickable links and secondary actions"
+      },
+      "caption": {
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 18,
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "application": "Helper text, footer text"
+      }
+    },
+  
+    "elementStyling": {
+      "screenContainer": {
+        "background": "linear-gradient(135deg, #4A2B7C 0%, #6B4A9E 100%)",
+        "paddingHorizontal": 24,
+        "paddingVertical": 40,
+        "flex": 1,
+        "justifyContent": "center",
+        "doNot": "Apply gradients to child elements"
+      },
+  
+      "illustrationContainer": {
+        "alignItems": "center",
+        "marginBottom": 40,
+        "background": "transparent",
+        "doNot": "Add background colors or gradients"
+      },
+  
+      "phoneIllustration": {
+        "width": 120,
+        "height": 200,
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 20,
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 8 },
+        "shadowOpacity": 0.15,
+        "shadowRadius": 16,
+        "elevation": 8,
+        "padding": 12,
+        "doNot": "Apply gradients or change background color"
+      },
+  
+      "phoneScreen": {
+        "backgroundColor": "#F8F9FA",
+        "borderRadius": 12,
+        "padding": 16,
+        "height": "100%",
+        "justifyContent": "space-between",
+        "doNot": "Use white or gradient backgrounds"
+      },
+  
+      "characterIllustration": {
+        "position": "absolute",
+        "right": -10,
+        "bottom": 20,
+        "width": 40,
+        "height": 60,
+        "doNot": "Add backgrounds or borders"
+      },
+  
+      "formContainer": {
+        "marginTop": 32,
+        "gap": 20,
+        "background": "transparent",
+        "doNot": "Add background colors"
+      },
+  
+      "inputGroup": {
+        "marginBottom": 16,
+        "background": "transparent"
+      },
+  
+      "inputLabel": {
+        "fontSize": 14,
+        "fontWeight": "600",
+        "color": "#FFFFFF",
+        "marginBottom": 8,
+        "doNot": "Use dark colors or gradients"
+      },
+  
+      "textInput": {
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 12,
+        "paddingHorizontal": 16,
+        "paddingVertical": 14,
+        "fontSize": 16,
+        "color": "#495057",
+        "borderWidth": 0,
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 2 },
+        "shadowOpacity": 0.1,
+        "shadowRadius": 4,
+        "elevation": 2,
+        "states": {
+          "focused": {
+            "shadowOpacity": 0.2,
+            "shadowRadius": 6,
+            "elevation": 4,
+            "doNot": "Change background color or add borders"
+          }
+        },
+        "doNot": "Apply gradients or dark backgrounds"
+      },
+  
+      "passwordInput": {
+        "extends": "textInput",
+        "secureTextEntry": true,
+        "doNot": "Show password by default"
+      },
+  
+      "forgotPasswordLink": {
+        "alignSelf": "flex-end",
+        "marginTop": 8,
+        "marginBottom": 32,
+        "background": "transparent"
+      },
+  
+      "forgotPasswordText": {
+        "fontSize": 14,
+        "fontWeight": "500",
+        "color": "#4ECDC4",
+        "textDecorationLine": "none",
+        "doNot": "Use underlines or white color"
+      },
+  
+      "primaryButton": {
+        "backgroundColor": "#4ECDC4",
+        "borderRadius": 12,
+        "paddingVertical": 16,
+        "paddingHorizontal": 24,
+        "alignItems": "center",
+        "justifyContent": "center",
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 4 },
+        "shadowOpacity": 0.15,
+        "shadowRadius": 8,
+        "elevation": 4,
+        "states": {
+          "pressed": {
+            "backgroundColor": "#3FC1B8",
+            "shadowOpacity": 0.25,
+            "transform": [{ "scale": 0.98 }]
+          },
+          "disabled": {
+            "backgroundColor": "#ADB5BD",
+            "shadowOpacity": 0.05
+          }
+        },
+        "doNot": "Use purple colors or gradients"
+      },
+  
+      "primaryButtonText": {
+        "fontSize": 18,
+        "fontWeight": "600",
+        "color": "#FFFFFF",
+        "textAlign": "center",
+        "doNot": "Use dark colors"
+      },
+  
+      "signUpContainer": {
+        "flexDirection": "row",
+        "justifyContent": "center",
+        "alignItems": "center",
+        "marginTop": 24,
+        "background": "transparent"
+      },
+  
+      "signUpText": {
+        "fontSize": 14,
+        "fontWeight": "400",
+        "color": "#FFFFFF",
+        "doNot": "Use dark colors"
+      },
+  
+      "signUpLink": {
+        "fontSize": 14,
+        "fontWeight": "500", 
+        "color": "#4ECDC4",
+        "marginLeft": 4,
+        "doNot": "Use underlines"
+      }
+    },
+  
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 24,
+      "xl": 32,
+      "xxl": 40
+    },
+  
+    "borderRadius": {
+      "small": 8,
+      "medium": 12,
+      "large": 16,
+      "xlarge": 20,
+      "round": 50
+    },
+  
+    "shadows": {
+      "small": {
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 2 },
+        "shadowOpacity": 0.1,
+        "shadowRadius": 4,
+        "elevation": 2,
+        "application": "Input fields, small cards"
+      },
+      "medium": {
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 4 },
+        "shadowOpacity": 0.15,
+        "shadowRadius": 8,
+        "elevation": 4,
+        "application": "Buttons, modal containers"
+      },
+      "large": {
+        "shadowColor": "#000000",
+        "shadowOffset": { "width": 0, "height": 8 },
+        "shadowOpacity": 0.15,
+        "shadowRadius": 16,
+        "elevation": 8,
+        "application": "Floating elements, illustrations"
+      }
+    },
+  
+    "animations": {
+      "buttonPress": {
+        "type": "spring",
+        "duration": 150,
+        "transform": [{ "scale": 0.98 }],
+        "application": "Button press feedback only"
+      },
+      "fadeIn": {
+        "type": "timing",
+        "duration": 300,
+        "opacity": { "from": 0, "to": 1 },
+        "application": "Screen transitions, modal appearances"
+      }
+    },
+  
+    "layout": {
+      "screenPadding": 24,
+      "formGap": 20,
+      "inputGroupGap": 16,
+      "buttonHeight": 52,
+      "inputHeight": 48,
+      "illustrationSize": {
+        "width": 120,
+        "height": 200
+      }
+    },
+  
+    "doNotRules": {
+      "colorMisapplication": [
+        "Never apply screen gradient to individual components",
+        "Never use purple colors on buttons - teal only for primary actions",
+        "Never use dark text on dark backgrounds",
+        "Never apply card shadows to text elements",
+        "Never use gradients on input fields - solid white only"
+      ],
+      "componentMisuse": [
+        "Never add backgrounds to transparent containers",
+        "Never change illustration colors - maintain original design",
+        "Never apply button styling to text links",
+        "Never use input styling for display text",
+        "Never apply screen-level padding to individual form elements"
+      ],
+      "visualEffects": [
+        "Never stack multiple shadows on the same element", 
+        "Never apply gradients and solid colors simultaneously",
+        "Never use different border radius values within same component type",
+        "Never apply button animations to non-interactive elements"
+      ]
+    },
+  
+    "accessibilityGuidelines": {
+      "colorContrast": {
+        "textOnPurpleBackground": "4.5:1 minimum",
+        "textOnWhiteBackground": "4.5:1 minimum",
+        "linkTextContrast": "3:1 minimum"
+      },
+      "touchTargets": {
+        "minimumSize": 44,
+        "buttonPadding": 16,
+        "linkPadding": 12
+      },
+      "textScaling": {
+        "supportsDynamicType": true,
+        "maxScaleMultiplier": 1.5
+      }
+    },
+  
+    "responsiveBreakpoints": {
+      "small": "< 375px width",
+      "medium": "375px - 428px width", 
+      "large": "> 428px width",
+      "adjustments": {
+        "small": {
+          "screenPadding": 16,
+          "fontSize": "scale down 0.9x"
+        },
+        "large": {
+          "maxWidth": 400,
+          "centerHorizontally": true
+        }
+      }
+    }
+  }
